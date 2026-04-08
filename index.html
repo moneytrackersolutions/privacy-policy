@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Money Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f5f7fb;
+            padding: 20px;
+            line-height: 1.6;
+            color: #1a1a2e;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+        
+        .date {
+            color: #6c757d;
+            font-size: 14px;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        h2 {
+            font-size: 20px;
+            margin: 24px 0 12px 0;
+            color: #1a1a2e;
+        }
+        
+        h3 {
+            font-size: 16px;
+            margin: 16px 0 8px 0;
+            color: #1a1a2e;
+        }
+        
+        p {
+            margin-bottom: 12px;
+            color: #4a5568;
+        }
+        
+        ul {
+            margin: 12px 0 12px 24px;
+            color: #4a5568;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+        
+        th, td {
+            border: 1px solid #e9ecef;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 20px;
+            margin-left: 8px;
+        }
+        
+        .encryption-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 20px;
+            margin-left: 8px;
+        }
+        
+        hr {
+            margin: 24px 0;
+            border: none;
+            border-top: 1px solid #e9ecef;
+        }
+        
+        .footer {
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid #e9ecef;
+            text-align: center;
+            font-size: 12px;
+            color: #6c757d;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <div class="date">Last updated: April 2, 2026</div>
+        
+        <p>Money Tracker is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our mobile application.</p>
+        
+        <p><strong>By using Money Tracker, you agree to this Privacy Policy.</strong></p>
+        
+        <h2>1. Information We Collect</h2>
+        <p><strong>We do not collect any personal information.</strong> All your data stays on your device and is encrypted with your PIN.</p>
+        
+        <table>
+            <tr>
+                <th>Data Type</th>
+                <th>How It's Handled</th>
+            </tr>
+            <tr>
+                <td>Transactions (income, expenses, categories)</td>
+                <td>Encrypted locally with AES-256 + stored on your device only</td>
+            </tr>
+            <tr>
+                <td>Budgets and categories</td>
+                <td>Encrypted locally with AES-256 + stored on your device only</td>
+            </tr>
+            <tr>
+                <td>User name</td>
+                <td>Encrypted locally + stored on your device only</td>
+            </tr>
+            <tr>
+                <td>PIN (6-digit code)</td>
+                <td>Never stored. Used to derive encryption key with PBKDF2</td>
+            </tr>
+            <tr>
+                <td>Personal information</td>
+                <td>Not collected or transmitted</td>
+            </tr>
+        </table>
+        
+        <h2>2. Encryption & Security</h2>
+        <p>Money Tracker uses industry-standard encryption to protect your financial data:</p>
+        <ul>
+            <li><strong>AES-256-GCM</strong> - Military-grade encryption for all your data</li>
+            <li><strong>PBKDF2</strong> - Secure key derivation with 100,000 iterations</li>
+            <li><strong>6-digit PIN</strong> - Your data can only be accessed with your PIN</li>
+            <li><strong>Session timeout</strong> - Automatically locks after 5 minutes of inactivity</li>
+            <li><strong>Lockout protection</strong> - After 3 failed PIN attempts, account locks for 5 minutes</li>
+            <li><strong>Memory-only keys</strong> - Encryption keys never stored, cleared on app close</li>
+        </ul>
+        <p><strong>Your PIN is never stored or transmitted.</strong> If you forget your PIN, your data cannot be recovered - this is by design for your security.</p>
+        
+        <h2>3. How Your Data Is Stored</h2>
+        <ul>
+            <li>All data is <strong>encrypted with AES-256</strong> before storage</li>
+            <li>Stored <strong>locally on your device</strong></li>
+            <li><strong>No data</strong> is sent to any server or cloud</li>
+            <li><strong>No account</strong> is required to use the app</li>
+            <li>The app works completely offline</li>
+            <li>Data is only decrypted in memory while you use the app</li>
+        </ul>
+        
+        <h2>4. Third-Party Services</h2>
+        <p>Money Tracker uses the following third-party service:</p>
+        <ul>
+            <li><strong>Chart.js</strong> - For displaying charts in the statistics section. Chart.js runs entirely on your device and does not collect any data.</li>
+        </ul>
+        <p>No other third-party services collect or transmit any data from the app.</p>
+        
+        <h2>5. Data Backup and Export</h2>
+        <ul>
+            <li>You can <strong>export</strong> your data to an encrypted JSON file (requires your PIN to decrypt)</li>
+            <li>You can <strong>import</strong> previously exported encrypted backups</li>
+            <li>Exported files are encrypted with your PIN - safe to store anywhere</li>
+            <li><strong>We recommend backing up your data before uninstalling the app</strong></li>
+        </ul>
+        
+        <h2>6. Data Deletion</h2>
+        <p>You can delete your data at any time:</p>
+        <ul>
+            <li><strong>Delete individual transactions:</strong> From the app interface</li>
+            <li><strong>Reset all data:</strong> Go to Menu → Data → Reset Data and select what to delete</li>
+            <li><strong>Uninstall the app:</strong> This removes all encrypted data stored by the app</li>
+        </ul>
+        
+        <h2>7. Permissions</h2>
+        <p>Money Tracker does not require any special permissions to function. The app works entirely offline with no internet access required.</p>
+        
+        <h2>8. Children's Privacy</h2>
+        <p>Money Tracker does not knowingly collect any personal information from children. The app does not require any personal information to function.</p>
+        
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. Changes are effective immediately upon posting.</p>
+        
+        <h2>10. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:moneytracker.op@gmail.com">moneytracker.op@gmail.com</a></p>
+        
+        <hr>
+        
+        <div class="footer">
+            <p>© 2026 Money Tracker. All rights reserved.</p>
+            <p>🔒 Your data is encrypted with AES-256. Only you can access it.</p>
+            <p>Designed By Joan Martinez</p>
+        </div>
+    </div>
+</body>
+</html>
